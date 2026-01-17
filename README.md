@@ -2,7 +2,7 @@
 
 👩‍💻 Aspiring Software Developer | 🤖 Passionate about AI & 🌐 Web Development 🚀  
 
-💡 I’m currently learning full-stack development and building projects to improve my skills.
+💡 I’m currently learning to build projects to improve my skills.
 
 ---
 
