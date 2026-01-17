@@ -8,7 +8,6 @@
 
 ## 🛠️ Skills
 - Python, JavaScript, HTML, CSS  
-- React, Bootstrap  
 - Git & GitHub  
 
 ---
